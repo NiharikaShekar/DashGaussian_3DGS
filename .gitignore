@@ -8,3 +8,7 @@ tensorboard_3d
 screenshots
 __pycache__
 data
+*.egg-info/
+training_log.txt
+test_env.bat
+test_build.py
